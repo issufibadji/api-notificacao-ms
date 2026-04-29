@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r src/main/java/com/javanauta src/main/java/com/issufibadji)",
+      "Bash(cp -r src/test/java/com/javanauta src/test/java/com/issufibadji)"
+    ]
+  }
+}
